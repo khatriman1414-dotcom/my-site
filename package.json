@@ -1,0 +1,11 @@
+{
+  "name": "mero-shop-accounting-tests",
+  "private": true,
+  "description": "Run `npm install` once, then `node accounting-tests.js` (or `npm test`) to regression-test the MERO SHOP accounting engine.",
+  "scripts": {
+    "test": "node accounting-tests.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.0.0"
+  }
+}
